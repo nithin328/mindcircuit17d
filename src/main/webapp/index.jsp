@@ -105,7 +105,7 @@ h1 {
 
 <div class="spring season"></div>
 
-<h1>nithin</h1>
+<h1>nithi</h1>
 
 <div class="subtitle">
     AUTOMATE • DEPLOY • INNOVATE
