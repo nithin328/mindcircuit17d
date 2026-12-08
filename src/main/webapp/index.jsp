@@ -28,7 +28,7 @@ body {
 }
 
 /* Animated fire background */
-.fire {
+.sky {
     position: absolute;
     inset: 0;
     background:
