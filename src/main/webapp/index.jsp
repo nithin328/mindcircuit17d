@@ -103,7 +103,7 @@ h1 {
 
 <body>
 
-<div class="spring season"></div>
+<div class="sky"></div>
 
 <h1>nithin</h1>
 
