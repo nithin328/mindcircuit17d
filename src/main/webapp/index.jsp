@@ -105,7 +105,7 @@ h1 {
 
 <div class="sky"></div>
 
-<h1>GOOD MORNING EVERYONE</h1>
+<h1>GOOD MORNING FRNDS</h1>
 
 <div class="subtitle">
     AUTOMATE • DEPLOY • INNOVATE
