@@ -105,7 +105,7 @@ h1 {
 
 <div class="sky"></div>
 
-<h1>hiii</h1>
+<h1>good nyt to everyone</h1>
 
 <div class="subtitle">
     AUTOMATE • DEPLOY • INNOVATE
