@@ -17,12 +17,12 @@
 	<distributionManagement>
 		 <snapshotRepository>
 		    <id>NexusRepo</id>
-		    <url>http://100.61.175.87:8081/#preview/admin/repository/repositories/practice-snapshot/</url>
+		    <url>http://ec2-98-92-192-53.compute-1.amazonaws.com:8081/repository/practice-snapshot/</url>
 		 </snapshotRepository>
 		
 		<repository>
 		    <id>NexusRepo</id>
-		    <url>http://100.61.175.87:8081/repository/practice-realese/</url>
+		    <url>http://ec2-98-92-192-53.compute-1.amazonaws.com:8081/repository/practice-realese/</url>
 		</repository>
   	</distributionManagement>
     
