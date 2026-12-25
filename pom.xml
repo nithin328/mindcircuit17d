@@ -16,12 +16,12 @@
 
 	<distributionManagement>
 		 <snapshotRepository>
-		    <id>practice-snapshot</id>
+		    <id>NexusRepo</id>
 		    <url>http://http://44.204.199.209:8081/repository/practice-snapshot/</url>
 		 </snapshotRepository>
 		
 		<repository>
-		    <id>practice-realese</id>
+		    <id>NexusRepo</id>
 		    <url>http://http://44.204.199.209:8081/repository/practice-realese/</url>
 		</repository>
   	</distributionManagement>
